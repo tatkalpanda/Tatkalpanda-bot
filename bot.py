@@ -10,7 +10,7 @@ import time
 # ==========================
 
 BOT_TOKEN = "8528262670:AAHaA80zSC52hzEcmwl732B0j1E5Gtad1Wo"          # Put your Telegram Bot Token here
-API_URL = "https://paid2flix-num-info-api.alphamovies.workers.dev/?num=9918824247&key=premium_key_909"            # Put external API URL here
+API_URL = "https://flix-num-info-api-self.vercel.app/?num=9918824247&key=flixpaidapi"            # Put external API URL here
 
 BASE_URL = f"https://api.telegram.org/bot{BOT_TOKEN}"
 

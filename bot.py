@@ -133,7 +133,7 @@ def handle_message(chat_id, text):
 
         send_message(
             chat_id,
-            "📞 Send 10 digit mobile number:"
+            "📞 Eha Mobile number send karo:"
         )
 
         return
@@ -143,7 +143,7 @@ def handle_message(chat_id, text):
 
         send_message(
             chat_id,
-            "🔍 Checking..."
+            "🔍 Thora sabar karo ........"
         )
 
         result = lookup_phone(text)
